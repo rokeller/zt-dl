@@ -44,7 +44,7 @@ jobs:
         pnpm -C server/client/ lint
         pnpm -C server/client/ build
       env:
-        VITE_APP_VERSION: ${{ github.event.release.name }}
+        VITE_APP_VERSION: ${{ github.ref_name }}
 
     - name: Build CLI
       run: |
@@ -52,7 +52,7 @@ jobs:
         CGO_ENABLED=0 GOOS=${{ matrix.os }} GOARCH=${{ matrix.arch }} go build \
             -o '_out/' \
             -ldflags "-s -w \
-                -X github.com/rokeller/zt-dl/cmd.version=${{ github.event.release.name }}"
+                -X github.com/rokeller/zt-dl/cmd.version=${{ github.ref_name }}"
         
         tar -cvzf "$ARCHIVE_NAME" -C _out $(ls -A _out)
         echo "ARCHIVE_PATH=$ARCHIVE_NAME" >> "$GITHUB_ENV"
