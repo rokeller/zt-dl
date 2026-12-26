@@ -48,6 +48,20 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v7
 
+    - uses: pnpm/setup@v3
+      if: matrix.language == 'go'
+      with:
+        version: 12
+        cache: true
+        runtime: node@lts
+        working-directory: internal/server/client/
+        require-lockfile: true
+        install: true
+
+    - name: Build Web UI for Go embed
+      if: matrix.language == 'go'
+      run: pnpm -C internal/server/client/ build
+
     # Add any setup steps before running the `github/codeql-action/init` action.
     # This includes steps like installing compilers or runtimes (`actions/setup-node`
     # or others). This is typically only required for manual builds.

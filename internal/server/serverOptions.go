@@ -1,8 +1,8 @@
 package server
 
 import (
-	"github.com/rokeller/zt-dl/ffmpeg"
-	"github.com/rokeller/zt-dl/zattoo"
+	"github.com/rokeller/zt-dl/internal/ffmpeg"
+	"github.com/rokeller/zt-dl/internal/zattoo"
 )
 
 func WithZattooAccount(a *zattoo.Account) ServeOption {

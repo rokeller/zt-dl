@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	e "github.com/rokeller/zt-dl/exec"
+	e "github.com/rokeller/zt-dl/internal/exec"
 )
 
 // probeResult matches the JSON output from ffprobe.

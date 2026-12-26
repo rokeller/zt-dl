@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/rokeller/zt-dl/ffmpeg"
+	"github.com/rokeller/zt-dl/internal/ffmpeg"
 )
 
 type toDownload struct {

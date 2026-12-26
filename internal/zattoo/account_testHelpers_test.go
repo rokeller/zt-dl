@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rokeller/zt-dl/zattoo"
+	"github.com/rokeller/zt-dl/internal/zattoo"
 )
 
 func TestNewAccountWithSession(t *testing.T) {

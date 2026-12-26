@@ -8,8 +8,8 @@ import (
 	"reflect"
 	"testing"
 
-	e "github.com/rokeller/zt-dl/exec"
-	"github.com/rokeller/zt-dl/test"
+	e "github.com/rokeller/zt-dl/internal/exec"
+	"github.com/rokeller/zt-dl/internal/testutil"
 )
 
 func Test_downloadable_DetectStreams_ffprobe_Complete(t *testing.T) {
