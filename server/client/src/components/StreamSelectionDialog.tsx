@@ -41,9 +41,9 @@ function SourceStreamsListItems({ sourceStreams, selectedStreams, onToggleItem }
             const needTypeSection = lastType != s.type;
             lastType = s.type;
             return (
-                <>
+                <React.Fragment key={id}>
                     {needTypeSection ? <ListSubheader>{s.type}</ListSubheader> : null}
-                    <ListItem key={id} disablePadding>
+                    <ListItem disablePadding>
                         <ListItemButton role={undefined} onClick={() => onToggleItem(s)}>
                             <ListItemIcon>
                                 <Checkbox
@@ -56,7 +56,7 @@ function SourceStreamsListItems({ sourceStreams, selectedStreams, onToggleItem }
                             <ListItemText id={id} primary={s.desc} />
                         </ListItemButton>
                     </ListItem>
-                </>
+                </React.Fragment>
             )
         })
     );

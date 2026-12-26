@@ -59,10 +59,10 @@ export function RecordingsList() {
             lastYear = curYear;
 
             return (
-                <>
-                    {showDivider && (<YearDivider year={curYear} key={'year-' + curYear} />)}
-                    < RecordingListItem key={'rec-' + r.id} recording={r} />
-                </>
+                <React.Fragment key={'rec-' + r.id}>
+                    {showDivider && (<YearDivider year={curYear} />)}
+                    <RecordingListItem recording={r} />
+                </React.Fragment>
             );
         }) :
         Array.from({ length: 12, }).map((_, i) => (

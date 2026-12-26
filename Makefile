@@ -13,25 +13,29 @@ release:
 client:
 	@pnpm -C server/client/ build
 
+.PHONY: lint
+lint:
+	@pnpm -C server/client/ lint
+
 .PHONY: test
 test: zt-dl
+	@pnpm -C server/client/ test
 	@go test ./...
 
 .PHONY: cover
 cover: zt-dl
+	@pnpm -C server/client/ test:coverage
 	@go test ./... -coverprofile=coverage.full.out
 	@cat coverage.full.out | grep -v "test/" > coverage.out
 	@go tool cover -func=coverage.out
 	@go tool cover -html=coverage.out -o coverage.html
 	@go-cover-treemap -coverprofile coverage.out > coverage.svg
 
-.PHONY: tidy
-tidy:
-	@go mod tidy
-
 .PHONY: update
 update:
+	@pnpm -C server/client/ up --interactive --latest
 	@go get -u ./...
+	@go mod tidy
 
 .PHONY: clean
 clean:
