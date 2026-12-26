@@ -7,7 +7,7 @@ import (
 	"os"
 	"time"
 
-	e "github.com/rokeller/zt-dl/exec"
+	e "github.com/rokeller/zt-dl/internal/exec"
 )
 
 type downloadable struct {

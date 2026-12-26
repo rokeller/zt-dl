@@ -20,7 +20,7 @@ jobs:
         version: 12
         cache: true
         runtime: node@lts
-        working-directory: server/client/
+        working-directory: internal/server/client/
         require-lockfile: true
         install: true
 
@@ -36,9 +36,9 @@ jobs:
 
     - name: Build Web UI
       run: |
-        pnpm -C server/client/ lint
-        pnpm -C server/client/ test
-        pnpm -C server/client/ build
+        pnpm -C internal/server/client/ lint
+        pnpm -C internal/server/client/ test
+        pnpm -C internal/server/client/ build
 
     - name: Build CLI
       run: go build

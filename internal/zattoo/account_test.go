@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rokeller/zt-dl/test"
+	"github.com/rokeller/zt-dl/internal/testutil"
 )
 
 func TestDefaultHttpClientFactory(t *testing.T) {

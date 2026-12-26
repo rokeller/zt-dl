@@ -4,7 +4,7 @@ import (
 	"fmt"
 
 	"github.com/google/uuid"
-	"github.com/rokeller/zt-dl/ffmpeg"
+	"github.com/rokeller/zt-dl/internal/ffmpeg"
 )
 
 type interactiveStreamsSelector struct {

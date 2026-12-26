@@ -11,10 +11,10 @@ import (
 	"testing"
 	"time"
 
-	e "github.com/rokeller/zt-dl/exec"
-	"github.com/rokeller/zt-dl/ffmpeg"
-	"github.com/rokeller/zt-dl/test"
-	"github.com/rokeller/zt-dl/zattoo"
+	e "github.com/rokeller/zt-dl/internal/exec"
+	"github.com/rokeller/zt-dl/internal/ffmpeg"
+	"github.com/rokeller/zt-dl/internal/testutil"
+	"github.com/rokeller/zt-dl/internal/zattoo"
 )
 
 func Test_downloadQueue_Run(t *testing.T) {

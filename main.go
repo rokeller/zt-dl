@@ -6,7 +6,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/rokeller/zt-dl/cmd"
+	"github.com/rokeller/zt-dl/internal/cmd"
 )
 
 func main() {

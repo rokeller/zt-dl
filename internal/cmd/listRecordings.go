@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/rokeller/zt-dl/zattoo"
+	"github.com/rokeller/zt-dl/internal/zattoo"
 	"github.com/spf13/cobra"
 )
 

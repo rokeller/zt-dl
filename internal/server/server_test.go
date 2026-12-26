@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	e "github.com/rokeller/zt-dl/exec"
-	"github.com/rokeller/zt-dl/test"
-	"github.com/rokeller/zt-dl/zattoo"
+	e "github.com/rokeller/zt-dl/internal/exec"
+	"github.com/rokeller/zt-dl/internal/testutil"
+	"github.com/rokeller/zt-dl/internal/zattoo"
 )
 
 func TestServe(t *testing.T) {

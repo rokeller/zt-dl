@@ -8,7 +8,7 @@ updates:
       timezone: Europe/Zurich
 
   - package-ecosystem: npm
-    directory: /server/client/
+    directory: /internal/server/client/
     schedule:
       interval: daily
       time: "05:32"

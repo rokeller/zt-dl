@@ -4,9 +4,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/rokeller/zt-dl/exec"
-	"github.com/rokeller/zt-dl/ffmpeg"
-	"github.com/rokeller/zt-dl/zattoo"
+	"github.com/rokeller/zt-dl/internal/exec"
+	"github.com/rokeller/zt-dl/internal/ffmpeg"
+	"github.com/rokeller/zt-dl/internal/zattoo"
 	"github.com/spf13/cobra"
 )
 

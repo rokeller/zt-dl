@@ -7,8 +7,8 @@ import (
 	"reflect"
 	"testing"
 
-	e "github.com/rokeller/zt-dl/exec"
-	"github.com/rokeller/zt-dl/test"
+	e "github.com/rokeller/zt-dl/internal/exec"
+	"github.com/rokeller/zt-dl/internal/testutil"
 )
 
 func TestNewDownloadable(t *testing.T) {

@@ -9,8 +9,8 @@ import (
 	"testing"
 
 	"github.com/gorilla/mux"
-	"github.com/rokeller/zt-dl/test"
-	"github.com/rokeller/zt-dl/zattoo"
+	"github.com/rokeller/zt-dl/internal/testutil"
+	"github.com/rokeller/zt-dl/internal/zattoo"
 )
 
 func Test_recordingsApiController_listAll(t *testing.T) {

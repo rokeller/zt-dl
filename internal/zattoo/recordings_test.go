@@ -6,7 +6,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/rokeller/zt-dl/test"
+	"github.com/rokeller/zt-dl/internal/testutil"
 )
 
 func Test_session_getPlaylist(t *testing.T) {

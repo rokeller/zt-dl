@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/rokeller/zt-dl/exec"
-	"github.com/rokeller/zt-dl/server"
-	"github.com/rokeller/zt-dl/zattoo"
+	"github.com/rokeller/zt-dl/internal/exec"
+	"github.com/rokeller/zt-dl/internal/server"
+	"github.com/rokeller/zt-dl/internal/zattoo"
 	"github.com/spf13/cobra"
 )
 
