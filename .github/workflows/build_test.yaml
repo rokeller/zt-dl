@@ -37,6 +37,7 @@ jobs:
     - name: Build Web UI
       run: |
         pnpm -C server/client/ lint
+        pnpm -C server/client/ test
         pnpm -C server/client/ build
 
     - name: Build CLI

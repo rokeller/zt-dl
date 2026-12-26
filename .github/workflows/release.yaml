@@ -42,6 +42,7 @@ jobs:
     - name: Build Web UI
       run: |
         pnpm -C server/client/ lint
+        pnpm -C server/client/ test
         pnpm -C server/client/ build
       env:
         VITE_APP_VERSION: ${{ github.ref_name }}
